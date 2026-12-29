@@ -63,7 +63,7 @@ const TeamSection = () => {
             role: 'Researcher, Developer',
             title: 'PhD Student @UIUC',
             image: boImg,
-            website: 'https://www.boshui.site/',
+            website: 'https://www.boshui.us/',
         },
         {
             name: 'Cong Wang',
